@@ -1,0 +1,47 @@
+{
+  "protected_attributes_excluded_from_features": [
+    "gender",
+    "age"
+  ],
+  "features_used": [
+    "manager_changes",
+    "pay_vs_band_10pct",
+    "overtime",
+    "promoted_last_2y",
+    "engagement",
+    "dept_Warehouse",
+    "dept_Sales",
+    "dept_IT",
+    "dept_Finance"
+  ],
+  "high_risk_rate_by_group": {
+    "gender": {
+      "F": {
+        "n": 723,
+        "high_risk_rate": 0.3292
+      },
+      "M": {
+        "n": 762,
+        "high_risk_rate": 0.3871
+      },
+      "X": {
+        "n": 18,
+        "high_risk_rate": 0.5556
+      }
+    },
+    "age_band": {
+      "30-44": {
+        "n": 880,
+        "high_risk_rate": 0.3614
+      },
+      "45+": {
+        "n": 258,
+        "high_risk_rate": 0.3372
+      },
+      "<30": {
+        "n": 365,
+        "high_risk_rate": 0.3781
+      }
+    }
+  }
+}

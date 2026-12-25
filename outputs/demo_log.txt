@@ -1,0 +1,38 @@
+[Quillfield Logistics (fictional)] 3000 employees, 1497 departures (49.9%), 1503 right-censored (still employed)
+Overall median tenure-to-exit: 25 months; S(12)=0.713
+         segment     chi2  df  p_value
+      department 110.7716   4      0.0
+        overtime 171.0445   1      0.0
+promoted_last_2y  36.1456   1      0.0
+Cox converged=True in 4 Newton steps; LR chi2=375.0 (p=3.0e-75)
+                   hazard_ratio  hr_lower  hr_upper  true_hr  true_hr_in_ci
+manager_changes           1.276     1.199     1.358     1.25           True
+pay_vs_band_10pct         0.722     0.672     0.775     0.78          False
+overtime                  1.890     1.660     2.151     1.80           True
+promoted_last_2y          0.615     0.517     0.732     0.60           True
+engagement                0.722     0.668     0.781     0.70           True
+dept_Warehouse            1.501     1.281     1.759     1.40           True
+dept_Sales                1.139     0.954     1.360     1.20           True
+dept_IT                   0.846     0.675     1.061     0.90           True
+dept_Finance              0.757     0.606     0.946     0.80           True
+Harrell's C: train=0.6708  holdout=0.6583  (oracle with true risk on holdout=0.6573)
+PH check (scaled Schoenfeld vs rank(time)): global p=0.792; min per-covariate p=0.109
+Active employees scored: 1503; expected departures next 6m=221.8, 12m=397.0; tiers={'medium': 635, 'high': 543, 'low': 325}
+Budget curve (12-month horizon, ASSUMED effects):
+ budget    spent  employees_targeted  expected_departures_avoided  net_benefit
+      0      0.0                   0                          0.0          0.0
+  25000  24991.5                  63                          3.7      27706.7
+  50000  50000.0                 125                          7.1      54367.5
+  75000  74955.1                 189                         10.4      80384.6
+ 100000 100000.0                 250                         13.5     105313.0
+ 125000 124955.1                 314                         16.4     127264.0
+ 150000 150000.0                 375                         19.2     150144.4
+ 175000 174990.8                 439                         21.8     168639.7
+ 200000 200000.0                 500                         24.3     188725.4
+ 225000 224984.0                 564                         26.7     205278.3
+ 250000 250000.0                 625                         29.1     220541.1
+ 275000 274983.3                 690                         31.2     234568.5
+ 300000 300000.0                 750                         33.3     248611.2
+Plan @ 100k: {'employees': 250, 'spent': 100000.0, 'departures_avoided': 13.460159793583319, 'replacement_cost_saved': 205312.9927901512, 'intervention_mix': {'stay_interview_plus_development_plan': 250}}
+Fairness: high-risk rate by gender {'F': {'n': 723, 'high_risk_rate': 0.3292}, 'M': {'n': 762, 'high_risk_rate': 0.3871}, 'X': {'n': 18, 'high_risk_rate': 0.5556}}
+Done in 1.02 s. Outputs in /home/user/portofolio/harian/2026-12-25/employee-attrition-survival/outputs/
